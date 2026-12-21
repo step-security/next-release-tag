@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   Test:
-    name: OS ${{ matrix.os }} + node ${{ matrix.node }}
+    name: OS ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
@@ -32,12 +32,8 @@ jobs:
           persist-credentials: false
 
       - name: Sanity testing of the action
-        id: generate_release_tag
         uses: ./
         with:
           tag_prefix: 'v'
           tag_template: 'yy.mm.i'
           github_token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Manually check release tag
-        run: echo "${{ steps.generate_release_tag.outputs.next_release_tag }}"

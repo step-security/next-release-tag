@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "amitsingh-007/next-release-tag",
-    "synced_tag": "v6.7.0",
-    "synced_commit": "4c9de5e054a72cd4c2cb1db76d561cd19e2ea69a",
+    "synced_tag": "v6.8.0",
+    "synced_commit": "984806f99b1f8f73f3414cae51eb5cefbd0363ec",
     "archived": false
   },
   "build": {

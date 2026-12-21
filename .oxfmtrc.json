@@ -1,11 +1,14 @@
 {
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
   "singleQuote": true,
-  "tabWidth": 2,
   "printWidth": 80,
   "trailingComma": "es5",
+<<<<<<< e927a00f63f52fa92f6d6f59b80155e6fd4f1e28
   "bracketSpacing": true,
   "endOfLine": "lf",
   "sortPackageJson": true,
   "ignorePatterns": ["dist", ".github", ".pre-commit-config.yaml"]
+=======
+  "ignorePatterns": ["dist", ".github/workflows/pullfrog.yml"]
+>>>>>>> 6d58e34af34523c914b922582e0046029c979f7a
 }
