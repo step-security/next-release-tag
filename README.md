@@ -6,10 +6,7 @@
 
 A GitHub Action that works out your next date-based release tag from the previous one.
 
-[![Release](https://img.shields.io/github/v/release/amitsingh-007/next-release-tag)](https://github.com/amitsingh-007/next-release-tag/releases)
-[![Test](https://github.com/amitsingh-007/next-release-tag/actions/workflows/test.yml/badge.svg)](https://github.com/amitsingh-007/next-release-tag/actions/workflows/test.yml)
-[![Marketplace](https://img.shields.io/badge/marketplace-next--release--tag-blue?logo=github)](https://github.com/marketplace/actions/auto-generate-next-release-tag)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](licence)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 </div>
 
@@ -24,7 +21,7 @@ It only generates the tag. It does **not** create the release; pass the output t
 - Optional tag prefix, including a trailing `*` wildcard that picks the highest matching tag in numeric order (`v1.10` beats `v1.9`)
 - A `previous_tag` input to skip the lookup and bump from a tag you choose
 - Runs on the Node.js 24 Actions runtime, independent of the Node version your own steps use
-- Pairs with [`softprops/action-gh-release`](https://github.com/softprops/action-gh-release) or [`ncipollo/release-action`](https://github.com/ncipollo/release-action)
+- Pairs with [`step-security/action-gh-release`](https://github.com/step-security/action-gh-release) or [`step-security/release-action`](https://github.com/step-security/release-action)
 
 ## Quick start
 
@@ -130,10 +127,6 @@ The date comes from the runner's clock. GitHub-hosted runners use UTC, so a rele
 
 Pin to the major tag (`@v6`) to get every `v6.x` release automatically, or to an exact version (`@v6.5.0`) to avoid automatic upgrades.
 
-## Contributing
-
-See [contributing.md](contributing.md) for local setup, scripts and the release process.
-
 ## License
 
-[MIT](licence)
+[MIT](LICENSE)
