@@ -1,10 +1,19 @@
 {
-  "name": "next-release-tag",
-  "version": "6.6.0",
+  "name": "@step-security/next-release-tag",
+  "version": "6.8.0",
+  "private": true,
   "description": "Github Action to generate next Release Tag",
   "homepage": "https://github.com/step-security/next-release-tag#readme",
+  "bugs": {
+    "url": "https://github.com/step-security/next-release-tag/issues"
+  },
   "license": "MIT",
   "author": "step-security",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/step-security/next-release-tag.git"
+  },
+  "publisher": "step-security",
   "scripts": {
     "build": "tsdown",
     "dist": "npm run lint:ci && npm run typecheck && npm test && npm run build",
@@ -12,21 +21,25 @@
     "lint:ci": "oxlint",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc",
     "test": "vitest run"
   },
   "dependencies": {
     "@actions/core": "3.0.1",
     "@actions/github": "9.1.1",
-    "axios": "^1.18.1"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
-    "@types/node": "^26.1.1",
-    "oxfmt": "0.59.0",
-    "oxlint": "1.74.0",
-    "oxlint-tsgolint": "7.0.2001",
-    "tsdown": "0.22.12",
+    "@types/node": "26.6.11",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "tsdown": "0.23.8",
     "typescript": "7.0.2",
-    "vitest": "^4.1.11"
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=24",
+    "npm": ">=11"
   }
 }
